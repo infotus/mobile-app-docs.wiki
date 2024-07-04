@@ -20,3 +20,24 @@ Application features:
 - Has own point system for purchasing in-app items
 
  Cheer Support App [Repository](https://github.com/kyi-developers-organization/Cheer-Supports-Mobile-App/tree/features/NewIOSVersion)
+
+## App Settings
+
+Min IOS Deployment Target: 15.1
+
+Bundle Identifier: com.Kyi.Co.Ltd.Jp.Cheer-Supports
+
+Capabilities: 
+
+- Background Modes [ Background fetch, Remote Notification, Background processing ]
+- In-App Purchase
+- Push Notification
+
+
+Operation System: MacOS
+
+IDE: Xcode
+
+Programming Language: Swift
+
+Framework: SwiftUI
